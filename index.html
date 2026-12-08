@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mariama | Votre assistante WhatsApp en français et en wolof</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Accédez facilement aux informations administratives, aux prévisions météo et aux conseils agricoles au Sénégal, en français et en wolof, directement sur WhatsApp.">
+<meta name="description" content="Démarches administratives, météo et conseils agricoles au Sénégal. Posez votre question à Mariama sur WhatsApp, par écrit ou en vocal, en wolof ou en français.">
 <meta name="theme-color" content="#044724">
 <!-- Aperçu de partage (WhatsApp, réseaux) -->
 <link rel="canonical" href="https://mariama-13.github.io/">
@@ -23,358 +22,226 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23044724'/%3E%3Cpath d='M256 92c-98 0-178 66-178 148 0 46 25 87 65 114l-17 70c-2 8 7 14 14 9l78-50c12 3 25 4 38 4 98 0 178-66 178-147S354 92 256 92z' fill='%23fff'/%3E%3Cg fill='%23FCB002'%3E%3Crect x='163' y='206' width='26' height='70' rx='13'/%3E%3Crect x='207' y='170' width='26' height='142' rx='13'/%3E%3Crect x='251' y='140' width='26' height='202' rx='13'/%3E%3Crect x='295' y='178' width='26' height='126' rx='13'/%3E%3Crect x='339' y='212' width='26' height='58' rx='13'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="preload" as="image" href="captures/demarche_wolof.webp" type="image/webp">
 <style>
-  /* Mise en page : en-tête collant ; ouverture claire (texte à gauche, vraies captures à droite) ;
-     sections alternant blanc cassé et blanc ; une seule bande vert profond (« Pourquoi Mariama ») ;
-     motif récurrent discret : les barres jaunes de la note vocale du logo. */
+  /* Direction : sobre et éditoriale. Titres à empattements (comme le logo Xamle),
+     texte sans empattements, beaucoup de blanc, filets fins au lieu de cartes,
+     vert du logo en couleur principale, jaune réservé aux petits repères.
+     Les seuls visuels sont réels : captures WhatsApp, vidéo, portraits. */
   :root{
-    --vert:#044724;          /* vert du logo Xamle */
-    --vert-fonce:#03381C;
-    --vert-clair:#E3EFE6;    /* fonds d'icônes, bulles d'exemple */
-    --vert-moyen:#1D6B40;
-    --plein:#044724;         /* aplats verts sous texte blanc */
-    --jaune:#FCB002;         /* jaune du logo Xamle */
-    --jaune-texte:#8A5A00;   /* jaune lisible sur fond clair */
-    --fond:#F6F7F2;          /* blanc cassé */
-    --surface:#FFFFFF;
-    --encre:#0F2219;
-    --gris:#536359;
-    --trait:#E1E8E2;
-    --sur-vert:#FFFFFF;
-    --sur-vert-doux:#C8DDCF;
+    --vert:#044724; --vert-2:#0B5C33; --vert-pale:#E8F0EA;
+    --jaune:#FCB002; --jaune-texte:#8A5A00;
+    --papier:#FAFAF7; --blanc:#FFFFFF;
+    --encre:#13201A; --gris:#56625B; --filet:#E2E6E0;
+    --bulle:#D9FDD3; --bulle-encre:#13201A;
     --wa:#1A9E4B; --wa-survol:#157F3C;
-    --ombre:0 1px 2px rgba(15,34,25,.05), 0 6px 20px rgba(15,34,25,.06);
-    --rayon:20px;
-    --f-titre:"Bricolage Grotesque","Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;
+    --f-titre:"Source Serif 4",Georgia,"Times New Roman",serif;
     --f-texte:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
   }
   @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --vert:#3FAE72; --vert-fonce:#0E3022; --vert-clair:#163024; --vert-moyen:#5CC48B; --plein:#1E6B47;
-      --jaune:#FCB002; --jaune-texte:#FCB002;
-      --fond:#0B1410; --surface:#111D17; --encre:#E6EFE9; --gris:#9FB2A6; --trait:#20332A;
-      --sur-vert:#FFFFFF; --sur-vert-doux:#B7D0C0; --wa:#1FA853; --wa-survol:#1A9047;
-      --ombre:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+    :root{
+      --vert:#5BBE86; --vert-2:#7ACB9C; --vert-pale:#15281E;
+      --jaune:#FCB002; --jaune-texte:#F2C14E;
+      --papier:#0D1511; --blanc:#121C17;
+      --encre:#E7EEE9; --gris:#A3B2A9; --filet:#24352C;
+      --bulle:#144D37; --bulle-encre:#E7EEE9;
+      --wa:#1FA853; --wa-survol:#1A9047;
       color-scheme:dark;
     }
-  }
-  :root[data-theme="dark"]{
-    --vert:#3FAE72; --vert-fonce:#0E3022; --vert-clair:#163024; --vert-moyen:#5CC48B; --plein:#1E6B47;
-    --jaune:#FCB002; --jaune-texte:#FCB002;
-    --fond:#0B1410; --surface:#111D17; --encre:#E6EFE9; --gris:#9FB2A6; --trait:#20332A;
-    --sur-vert:#FFFFFF; --sur-vert-doux:#B7D0C0; --wa:#1FA853; --wa-survol:#1A9047;
-    --ombre:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
-    color-scheme:dark;
   }
 
   *{box-sizing:border-box}
   [hidden]{display:none !important}
-  html{scroll-behavior:smooth; scroll-padding-top:84px}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important; animation:none !important} }
-  body{margin:0; background:var(--fond); color:var(--encre); font-family:var(--f-texte); font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility}
-  img{max-width:100%; display:block}
+  html{scroll-behavior:smooth; scroll-padding-top:80px}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
+  body{margin:0; background:var(--papier); color:var(--encre); font-family:var(--f-texte); font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased}
+  img{max-width:100%; height:auto; display:block}
   a{color:inherit}
-  :focus-visible{outline:3px solid var(--jaune); outline-offset:3px; border-radius:8px}
-  h1,h2,h3{font-family:var(--f-titre); line-height:1.08; text-wrap:balance; margin:0; letter-spacing:-.02em}
-  h2{font-size:clamp(1.85rem, 3.4vw, 2.6rem); font-weight:700}
-  h3{font-size:1.2rem; font-weight:700; letter-spacing:-.01em}
-  p,ul,ol{margin:0}
-  .colonne{max-width:1160px; margin:0 auto; padding-left:max(20px, env(safe-area-inset-left, 0px)); padding-right:max(20px, env(safe-area-inset-right, 0px))}
-  .ico{width:24px; height:24px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+  :focus-visible{outline:3px solid var(--jaune); outline-offset:3px; border-radius:4px}
+  h1,h2,h3{font-family:var(--f-titre); font-weight:700; line-height:1.1; letter-spacing:-.01em; margin:0; text-wrap:balance}
+  h2{font-size:clamp(1.9rem, 3.4vw, 2.6rem)}
+  h3{font-size:1.2rem; line-height:1.25}
+  p,ul,ol,dl,dd,figure{margin:0}
+  .colonne{max-width:1120px; margin:0 auto; padding-left:max(22px, env(safe-area-inset-left, 0px)); padding-right:max(22px, env(safe-area-inset-right, 0px))}
   .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+  section{padding-block:104px}
+  @media (max-width:760px){ section{padding-block:72px} }
+  .blanc{background:var(--blanc)}
+  .intro{max-width:620px; margin-bottom:52px}
+  .intro p{margin-top:14px; color:var(--gris); font-size:1.08rem}
 
   /* Boutons */
-  .btn-wa{display:inline-flex; align-items:center; justify-content:center; gap:10px; background:var(--wa); color:#fff; text-decoration:none; font-weight:700;
-          border-radius:999px; transition:background .15s ease}
+  .btn-wa{display:inline-flex; align-items:center; gap:10px; background:var(--wa); color:#fff; text-decoration:none; font-weight:600; border-radius:999px; transition:background .15s}
   .btn-wa:hover{background:var(--wa-survol)}
   .btn-wa svg{width:22px; height:22px; flex:none}
-  .btn-wa.grand{font-size:1.08rem; padding:16px 26px 16px 20px; min-height:56px}
-  .btn-wa.petit{font-size:.92rem; padding:9px 16px 9px 12px; min-height:42px}
-  .btn-wa.petit svg{width:20px; height:20px}
-
-  /* ---------- En-tête ---------- */
-  body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top, 0px); z-index:30; background:var(--fond)}
-  .entete{position:sticky; top:env(safe-area-inset-top, 0px); z-index:25; background:color-mix(in srgb, var(--fond) 88%, transparent); backdrop-filter:saturate(1.4) blur(12px); -webkit-backdrop-filter:saturate(1.4) blur(12px); border-bottom:1px solid transparent; transition:border-color .2s}
-  .entete.defile{border-bottom-color:var(--trait)}
-  .entete .colonne{display:flex; align-items:center; gap:20px; min-height:72px}
-  .marque{display:flex; align-items:center; gap:11px; text-decoration:none; margin-right:auto}
-  .marque svg{width:40px; height:40px; flex:none}
-  .marque span{display:grid; line-height:1.1}
-  .marque b{font-family:var(--f-titre); font-size:1.4rem; font-weight:800; letter-spacing:-.02em}
-  .marque small{font-size:.74rem; color:var(--gris); font-weight:500}
-  .menu{display:flex; gap:4px; list-style:none; padding:0}
-  .menu a{display:block; padding:8px 12px; border-radius:10px; text-decoration:none; font-size:.95rem; font-weight:500; color:var(--gris)}
-  .menu a:hover{color:var(--encre); background:var(--vert-clair)}
-  .bascule{display:none; width:44px; height:44px; border:1px solid var(--trait); border-radius:12px; background:var(--surface); color:var(--encre); cursor:pointer; place-items:center}
-  @media (max-width:920px){
-    .entete .colonne{gap:10px; min-height:64px}
-    .bascule{display:grid}
-    .menu{position:absolute; left:0; right:0; top:100%; flex-direction:column; gap:0; background:var(--surface); border-bottom:1px solid var(--trait); box-shadow:var(--ombre);
-          padding:8px max(20px, env(safe-area-inset-right, 0px)) 14px max(20px, env(safe-area-inset-left, 0px))}
-    .menu a{padding:13px 8px; font-size:1.05rem; color:var(--encre); border-radius:10px}
-    .entete .btn-wa.petit .txt-long{display:none}
-  }
-  @media (min-width:921px){ .menu[hidden]{display:flex !important} .entete .btn-wa.petit .txt-court{display:none} }
-  @media (max-width:380px){ .marque small{display:none} }
-
-  /* ---------- Ouverture ---------- */
-  .ouverture{padding-block:48px 88px; overflow:hidden}
-  .ouverture .colonne{display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); gap:56px; align-items:center}
-  @media (max-width:900px){ .ouverture{padding-block:24px 64px} .ouverture .colonne{grid-template-columns:minmax(0,1fr); gap:44px} }
-  .pastille{display:inline-flex; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--trait); border-radius:999px; padding:6px 14px 6px 8px; font-size:.88rem; font-weight:600; color:var(--gris)}
-  .onde{display:inline-flex; align-items:center; gap:3px; height:22px; padding:0 6px; border-radius:999px; background:var(--vert-clair)}
-  .onde i{display:block; width:3px; border-radius:3px; background:var(--jaune)}
-  .onde i:nth-child(1){height:6px}.onde i:nth-child(2){height:11px}.onde i:nth-child(3){height:15px}.onde i:nth-child(4){height:10px}.onde i:nth-child(5){height:5px}
-  .ouverture h1{font-size:clamp(2.5rem, 5.4vw, 4.2rem); font-weight:800; letter-spacing:-.035em; margin-top:22px; color:var(--encre)}
-  .sous-titre{margin-top:18px; font-family:var(--f-titre); font-size:clamp(1.2rem, 2vw, 1.45rem); font-weight:600; color:var(--vert); letter-spacing:-.01em}
-  .description{margin-top:16px; font-size:1.1rem; color:var(--gris); max-width:33em}
-  .actions{display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin-top:30px}
-  .numero{display:flex; align-items:center; gap:8px; font-variant-numeric:tabular-nums}
-  .numero .num{font-weight:600; user-select:all; white-space:nowrap}
-  .copier{border:1px solid var(--trait); background:var(--surface); color:var(--gris); font:inherit; font-size:.8rem; font-weight:600; padding:5px 11px; border-radius:999px; cursor:pointer; min-height:32px}
+  .btn-wa.grand{font-size:1.06rem; padding:15px 26px 15px 20px; min-height:54px}
+  .btn-wa.petit{font-size:.92rem; padding:8px 16px 8px 12px; min-height:40px}
+  .btn-wa.petit svg{width:19px; height:19px}
+  .numero{display:inline-flex; align-items:center; gap:10px; font-variant-numeric:tabular-nums}
+  .numero .num{font-weight:600; white-space:nowrap; user-select:all}
+  .copier{font:inherit; font-size:.8rem; font-weight:600; color:var(--gris); background:transparent; border:1px solid var(--filet); border-radius:999px; padding:4px 11px; min-height:30px; cursor:pointer}
   .copier:hover{color:var(--encre); border-color:var(--gris)}
-  .domaines-cles{display:flex; flex-wrap:wrap; gap:10px; margin-top:34px; padding:0; list-style:none}
-  .domaines-cles a{display:inline-flex; align-items:center; gap:9px; padding:9px 15px 9px 10px; border-radius:14px; background:var(--surface); border:1px solid var(--trait); text-decoration:none; font-weight:600; font-size:.95rem}
-  .domaines-cles a:hover{border-color:var(--vert)}
-  .domaines-cles .rond{width:32px; height:32px; border-radius:10px; background:var(--vert-clair); color:var(--vert); display:grid; place-items:center}
-  .domaines-cles .ico{width:19px; height:19px}
 
-  .vitrine{position:relative; display:flex; justify-content:center; align-items:flex-start; min-height:0}
-  .telephone{position:relative; width:min(290px, 74vw); border-radius:44px; padding:9px; background:#0B100D; box-shadow:0 0 0 1px #2A332D inset, 0 24px 50px rgba(15,34,25,.18)}
-  .telephone img{width:100%; height:auto; aspect-ratio:384/832; border-radius:35px; background:#ECE5DD}
-  .vitrine .arriere{position:absolute; width:min(250px, 62vw); right:2%; top:56px; transform:rotate(5deg); opacity:.95; box-shadow:0 0 0 1px #2A332D inset, 0 18px 40px rgba(15,34,25,.14)}
-  .vitrine .avant{margin-right:24%; z-index:1}
-  @media (max-width:900px){ .vitrine .arriere{display:none} .vitrine .avant{margin-right:0} }
-  .bulle-info{position:absolute; z-index:2; left:-4%; bottom:16%; display:flex; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--trait); border-radius:16px 16px 16px 4px; padding:10px 14px; box-shadow:var(--ombre); font-size:.86rem; font-weight:600; max-width:220px}
-  .bulle-info .ico{color:var(--vert)}
-  @media (max-width:900px){ .bulle-info{left:2%; bottom:8%} }
+  /* En-tête */
+  body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top, 0px); z-index:30; background:var(--papier)}
+  .entete{position:sticky; top:env(safe-area-inset-top, 0px); z-index:25; background:color-mix(in srgb, var(--papier) 92%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid transparent; transition:border-color .2s}
+  .entete.defile{border-bottom-color:var(--filet)}
+  .entete .colonne{display:flex; align-items:center; gap:24px; min-height:68px}
+  .marque{display:flex; align-items:center; gap:10px; text-decoration:none; margin-right:auto}
+  .marque svg{width:34px; height:34px; flex:none}
+  .marque b{font-family:var(--f-titre); font-size:1.35rem; font-weight:700}
+  .marque small{font-size:.8rem; color:var(--gris); margin-left:2px}
+  .menu{display:flex; gap:2px; list-style:none; padding:0; margin:0}
+  .menu a{display:block; padding:8px 12px; text-decoration:none; font-size:.95rem; color:var(--gris); border-radius:6px}
+  .menu a:hover{color:var(--encre)}
+  .bascule{display:none; width:44px; height:44px; border:1px solid var(--filet); border-radius:8px; background:var(--blanc); color:var(--encre); cursor:pointer; place-items:center}
+  .bascule svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round}
+  @media (max-width:900px){
+    .entete .colonne{gap:10px; min-height:62px}
+    .bascule{display:grid}
+    .menu{position:absolute; left:0; right:0; top:100%; flex-direction:column; background:var(--blanc); border-bottom:1px solid var(--filet); padding:6px max(22px, env(safe-area-inset-right, 0px)) 12px max(22px, env(safe-area-inset-left, 0px))}
+    .menu a{padding:13px 0; font-size:1.05rem; color:var(--encre); border-bottom:1px solid var(--filet); border-radius:0}
+    .menu li:last-child a{border-bottom:none}
+    .entete .btn-wa.petit .long{display:none}
+    .marque small{display:none}
+  }
+  @media (min-width:901px){ .menu[hidden]{display:flex !important} .entete .btn-wa.petit .court{display:none} }
 
-  /* ---------- Sections ---------- */
-  section{padding-block:96px}
-  @media (max-width:700px){ section{padding-block:68px} }
-  .blanc{background:var(--surface)}
-  .tete{max-width:660px; display:grid; gap:14px; margin-bottom:48px}
-  .tete.centre{margin-inline:auto; text-align:center; justify-items:center}
-  .surtitre{display:inline-flex; align-items:center; gap:8px; font-size:.8rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase; color:var(--vert)}
-  .surtitre::before{content:""; width:18px; height:3px; border-radius:3px; background:var(--jaune)}
-  .tete p{font-size:1.08rem; color:var(--gris)}
+  /* 1. Accueil */
+  .accueil{padding-block:56px 0}
+  .accueil > .colonne{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:64px; align-items:center}
+  @media (max-width:900px){ .accueil{padding-top:28px} .accueil > .colonne{grid-template-columns:minmax(0,1fr); gap:44px} }
+  .accueil h1{font-size:clamp(2.6rem, 5.6vw, 4.4rem); line-height:1.02; letter-spacing:-.02em}
+  .accueil .chapo{margin-top:22px; font-size:clamp(1.1rem, 1.6vw, 1.25rem); color:var(--gris); max-width:30em}
+  .accueil .actions{display:flex; flex-wrap:wrap; align-items:center; gap:16px 24px; margin-top:34px}
+  .lien-video{display:inline-flex; align-items:center; gap:10px; font-weight:600; text-decoration:none; color:var(--vert)}
+  .lien-video span{width:36px; height:36px; border-radius:50%; border:1.5px solid currentColor; display:grid; place-items:center}
+  .lien-video svg{width:13px; height:13px; fill:currentColor; margin-left:2px}
+  .lien-video:hover{color:var(--encre)}
+  .distinction{margin-top:40px; padding-top:18px; border-top:1px solid var(--filet); font-size:.95rem; color:var(--gris)}
+  .distinction b{color:var(--encre); font-weight:600}
+  .distinction sup{font-size:.68em; line-height:0}
+  .vitrine{justify-self:center; width:min(300px, 78vw)}
+  .telephone{border-radius:42px; padding:9px; background:#0B100D; box-shadow:0 0 0 1px #2A332D inset, 0 22px 44px rgba(19,32,26,.16)}
+  .telephone img{width:100%; aspect-ratio:384/832; border-radius:33px; background:#ECE5DD}
+  .vitrine figcaption{margin-top:14px; font-size:.86rem; color:var(--gris); text-align:center; line-height:1.45}
 
-  /* Comment ça marche */
-  .etapes{list-style:none; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px; position:relative}
-  .etapes::before{content:""; position:absolute; top:31px; left:calc(16.66% + 20px); right:calc(16.66% + 20px); height:2px; background:repeating-linear-gradient(90deg, var(--trait) 0 8px, transparent 8px 14px)}
-  @media (max-width:800px){ .etapes{grid-template-columns:minmax(0,1fr); gap:30px} .etapes::before{display:none} }
-  .etapes li{display:grid; justify-items:center; text-align:center; gap:12px; position:relative}
-  @media (max-width:800px){ .etapes li{grid-template-columns:62px minmax(0,1fr); justify-items:start; text-align:left; gap:4px 18px} .etapes li .rond{grid-row:span 2} }
-  .etapes .rond{width:62px; height:62px; border-radius:20px; background:var(--plein); color:#fff; display:grid; place-items:center; position:relative}
-  .etapes .rond .ico{width:28px; height:28px}
-  .etapes .rond b{position:absolute; top:-8px; right:-8px; width:26px; height:26px; border-radius:50%; background:var(--jaune); color:#3A2A02; font-size:.8rem; display:grid; place-items:center; border:3px solid var(--fond)}
-  .etapes p{color:var(--gris); max-width:22em}
-  .sans-install{margin:44px auto 0; display:flex; align-items:center; justify-content:center; gap:12px; width:fit-content; max-width:100%; padding:12px 20px; border-radius:16px; background:var(--vert-clair); color:var(--encre); font-weight:600; text-align:left}
-  .sans-install .ico{color:var(--vert)}
+  /* Chiffres datés */
+  .chiffres{margin-top:88px; border-top:1px solid var(--filet); border-bottom:1px solid var(--filet); background:var(--blanc)}
+  @media (max-width:900px){ .chiffres{margin-top:64px} }
+  .chiffres dl{display:grid; grid-template-columns:repeat(4, minmax(0,1fr))}
+  @media (max-width:760px){ .chiffres dl{grid-template-columns:repeat(2, minmax(0,1fr))} }
+  .chiffres dl > div{padding:28px 24px 26px 0}
+  @media (min-width:761px){ .chiffres dl > div + div{padding-left:24px; border-left:1px solid var(--filet)} }
+  @media (max-width:760px){ .chiffres dl > div{padding:22px 12px 20px 0} .chiffres dl > div:nth-child(n+3){border-top:1px solid var(--filet)} }
+  .chiffres dt{font-family:var(--f-titre); font-size:clamp(2rem, 3.4vw, 2.6rem); font-weight:700; line-height:1; color:var(--vert)}
+  .chiffres dd{margin-top:8px; font-size:.95rem; color:var(--gris); line-height:1.4}
+  .chiffres .date{padding:0 0 18px; font-size:.82rem; color:var(--gris)}
 
-  /* Fonctionnalités */
-  .cartes{display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:20px}
-  .carte{grid-column:span 2; background:var(--fond); border-radius:var(--rayon); padding:28px; display:flex; flex-direction:column; gap:14px}
-  .carte:nth-child(4),.carte:nth-child(5){grid-column:span 3}
-  @media (max-width:980px){ .cartes{grid-template-columns:repeat(2, minmax(0,1fr))} .carte,.carte:nth-child(4){grid-column:span 1} .carte:nth-child(5){grid-column:1 / -1} }
-  @media (max-width:640px){ .cartes{grid-template-columns:minmax(0,1fr)} .carte:nth-child(5){grid-column:auto} }
-  .carte .rond{width:48px; height:48px; border-radius:14px; background:var(--plein); color:#fff; display:grid; place-items:center}
-  .carte p{color:var(--gris)}
-  .points{list-style:none; padding:0; display:grid; gap:6px; font-size:.95rem}
-  .points li{display:flex; gap:10px; align-items:baseline}
-  .points li::before{content:""; flex:none; width:6px; height:6px; border-radius:50%; background:var(--jaune); transform:translateY(-2px)}
-  .exemple{margin-top:auto; padding-top:6px}
-  .exemple span{display:block; font-size:.74rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--gris); margin-bottom:6px}
-  .exemple q{display:inline-block; quotes:"« " " »"; background:var(--surface); border:1px solid var(--trait); border-radius:16px 16px 16px 4px; padding:8px 14px; font-weight:500; font-size:.95rem}
+  /* 2. Comment ça marche */
+  .etapes{list-style:none; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:40px}
+  @media (max-width:900px){ .etapes{grid-template-columns:minmax(0,1fr); gap:44px; max-width:480px} }
+  .etapes li{display:grid; align-content:start; gap:10px}
+  .etapes .n{font-family:var(--f-titre); font-size:1rem; font-weight:700; color:var(--jaune-texte)}
+  .etapes p{color:var(--gris)}
+  .fragment{margin-top:10px; border-radius:10px; overflow:hidden; border:1px solid var(--filet); background:#ECE5DD}
+  .fragment img{width:100%}
 
-  /* Climat et agriculture */
-  .climat .colonne{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; align-items:start}
-  @media (max-width:900px){ .climat .colonne{grid-template-columns:minmax(0,1fr); gap:36px} }
-  .climat-texte{display:grid; gap:16px}
-  .climat-texte .tete{margin-bottom:8px}
-  .climat-texte > p{color:var(--gris); font-size:1.06rem; max-width:36em}
-  .climat-texte .climat-fort{color:var(--encre); font-weight:600; padding-left:16px; border-left:3px solid var(--jaune)}
-  .aide{list-style:none; padding:0; display:grid; gap:12px; margin-top:8px}
-  .aide li{display:grid; grid-template-columns:40px minmax(0,1fr); gap:14px; align-items:center}
-  .aide .ico{width:40px; height:40px; padding:9px; border-radius:12px; background:var(--vert-clair); color:var(--vert)}
-  .aide b{color:var(--encre)} .aide span{color:var(--gris)}
-  .decisions{background:var(--surface); border-radius:var(--rayon); padding:30px}
-  @media (max-width:560px){ .decisions{padding:22px} }
-  .decisions-intro{color:var(--gris); font-size:.95rem; margin-top:6px}
-  .decisions ul{list-style:none; padding:0; margin-top:20px; display:grid}
-  .decisions li{display:grid; grid-template-columns:150px minmax(0,1fr); gap:6px 18px; padding-block:14px; border-top:1px solid var(--trait)}
-  @media (max-width:560px){ .decisions li{grid-template-columns:minmax(0,1fr)} }
-  .decisions li b{color:var(--vert); font-weight:700}
-  .decisions q{quotes:"« " " »"; color:var(--encre)}
-  .decisions-note{margin-top:14px; padding-top:14px; border-top:1px solid var(--trait); font-size:.9rem; color:var(--gris)}
+  /* 3. Services */
+  .services{border-top:1px solid var(--encre)}
+  .service{display:grid; grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr) minmax(0,1fr); gap:10px 40px; align-items:baseline; padding-block:28px; border-bottom:1px solid var(--filet)}
+  @media (max-width:900px){ .service{grid-template-columns:minmax(0,1fr); gap:8px; padding-block:24px} }
+  .service h3{font-size:1.3rem}
+  .service p{color:var(--gris)}
+  .bulle{justify-self:end; align-self:center; quotes:none; max-width:100%; background:var(--bulle); color:var(--bulle-encre); border-radius:10px 10px 2px 10px; padding:9px 14px; font-weight:500; font-size:.96rem; box-shadow:0 1px 1px rgba(0,0,0,.08)}
+  @media (max-width:900px){ .bulle{justify-self:start; margin-top:6px} }
+  .note{margin-top:22px; font-size:.92rem; color:var(--gris)}
 
-  /* Démonstration */
-  .fleches{display:flex; align-items:center; gap:10px}
-  .fleches button{width:46px; height:46px; border-radius:50%; border:1px solid var(--trait); background:var(--surface); color:var(--encre); cursor:pointer; display:grid; place-items:center}
+  /* 4. Démonstration */
+  .demo{display:grid; grid-template-columns:minmax(0,320px) minmax(0,1fr); gap:64px; align-items:center}
+  @media (max-width:860px){ .demo{grid-template-columns:minmax(0,1fr); gap:32px} }
+  .video{width:100%; max-width:320px; margin-inline:auto; aspect-ratio:9/16; border-radius:18px; overflow:hidden; background:#0C2A1C}
+  .video video{display:block; width:100%; height:100%; object-fit:cover; background:#0C2A1C}
+  .demo h3{font-size:1.5rem}
+  .demo .duree{margin-top:6px; font-size:.92rem; color:var(--gris)}
+  .chapitres{list-style:none; padding:0; margin-top:22px; border-top:1px solid var(--filet)}
+  .chapitres button{width:100%; display:grid; grid-template-columns:54px minmax(0,1fr); gap:12px; align-items:baseline; text-align:left; font:inherit; color:var(--encre); background:none; border:0; border-bottom:1px solid var(--filet); padding:14px 4px; cursor:pointer}
+  .chapitres button:hover b{text-decoration:underline; text-underline-offset:3px}
+  .chapitres button[aria-current="true"]{background:var(--vert-pale)}
+  .chapitres .t{font-variant-numeric:tabular-nums; font-weight:600; color:var(--vert); font-size:.95rem}
+  .chapitres b{font-weight:600}
+  .chapitres small{display:block; color:var(--gris); font-size:.9rem; line-height:1.4; margin-top:2px}
+  .captures{margin-top:96px}
+  .captures-tete{display:flex; justify-content:space-between; align-items:end; gap:20px; margin-bottom:24px}
+  .captures-tete h3{font-size:1.35rem}
+  .fleches{display:flex; align-items:center; gap:8px}
+  .fleches button{width:44px; height:44px; border-radius:50%; border:1px solid var(--filet); background:var(--blanc); color:var(--encre); cursor:pointer; display:grid; place-items:center}
+  .fleches button svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
   .fleches button:hover:not(:disabled){border-color:var(--vert); color:var(--vert)}
-  .fleches button:disabled{opacity:.4; cursor:default}
-  .compteur{font-variant-numeric:tabular-nums; font-weight:600; color:var(--gris); min-width:3.5em; text-align:center}
-  .carrousel{display:grid; grid-auto-flow:column; grid-auto-columns:280px; gap:28px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; padding:6px 4px 18px; scrollbar-width:thin; list-style:none; margin:0}
-  @media (max-width:640px){ .carrousel{grid-auto-columns:78%; gap:18px} }
-  .carrousel li{scroll-snap-align:start; display:grid; gap:16px; align-content:start}
-  .carrousel .telephone{width:100%; border-radius:40px; padding:8px; box-shadow:0 0 0 1px #2A332D inset, 0 12px 30px rgba(15,34,25,.12)}
-  .carrousel .telephone img{border-radius:32px}
-  .legende b{display:flex; align-items:center; gap:8px; font-family:var(--f-titre); font-size:1.1rem; letter-spacing:-.01em}
-  .legende b em{font-style:normal; font-family:var(--f-texte); font-size:.72rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--jaune-texte); background:color-mix(in srgb, var(--jaune) 18%, transparent); padding:2px 8px; border-radius:999px}
-  .legende p{color:var(--gris); font-size:.95rem; margin-top:4px}
-  .note-demo{margin-top:18px; font-size:.9rem; color:var(--gris)}
+  .fleches button:disabled{opacity:.35; cursor:default}
+  .compteur{min-width:3.4em; text-align:center; font-variant-numeric:tabular-nums; font-size:.92rem; color:var(--gris)}
+  .carrousel{display:grid; grid-auto-flow:column; grid-auto-columns:250px; gap:28px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; padding:4px 2px 16px; margin:0; list-style:none; scrollbar-width:thin}
+  @media (max-width:640px){ .carrousel{grid-auto-columns:74%; gap:18px} }
+  .carrousel li{scroll-snap-align:start; display:grid; gap:14px; align-content:start}
+  .carrousel .telephone{border-radius:36px; padding:7px; box-shadow:0 0 0 1px #2A332D inset}
+  .carrousel .telephone img{border-radius:29px}
+  .carrousel b{font-weight:600}
+  .carrousel p{color:var(--gris); font-size:.92rem; line-height:1.45; margin-top:2px}
 
-  /* Vidéo de démonstration */
-  .video-demo{display:grid; grid-template-columns:minmax(0,340px) minmax(0,1fr); gap:56px; align-items:center; background:var(--fond); border-radius:28px; padding:40px; margin-bottom:80px}
-  @media (max-width:860px){ .video-demo{grid-template-columns:minmax(0,1fr); gap:30px; padding:20px 20px 26px; margin-bottom:60px} }
-  .video-cadre{width:100%; max-width:340px; margin-inline:auto; aspect-ratio:9/16; border-radius:28px; overflow:hidden; background:#0C2A1C; box-shadow:0 24px 50px rgba(15,34,25,.18)}
-  .video-cadre video{display:block; width:100%; height:100%; object-fit:cover; background:#0C2A1C}
-  .video-texte{display:grid; gap:14px; align-content:center}
-  .badge-video{display:inline-flex; align-items:center; gap:8px; width:fit-content; font-size:.76rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--jaune-texte); background:color-mix(in srgb, var(--jaune) 18%, transparent); padding:4px 12px; border-radius:999px}
-  .video-texte h3{font-size:clamp(1.5rem, 2.6vw, 2rem); letter-spacing:-.02em}
-  .video-texte > p{color:var(--gris)}
-  .chapitres{list-style:none; padding:0; margin-top:6px; display:grid; gap:8px}
-  .chapitres button{width:100%; display:grid; grid-template-columns:58px minmax(0,1fr); gap:14px; align-items:center; text-align:left; font:inherit; color:var(--encre); background:var(--surface); border:1px solid var(--trait); border-radius:14px; padding:11px 16px; cursor:pointer; transition:border-color .15s, background .15s}
-  .chapitres button:hover{border-color:var(--vert)}
-  .chapitres button[aria-current="true"]{border-color:var(--vert); background:var(--vert-clair)}
-  .chapitres .temps{display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:.95rem; color:var(--vert); font-variant-numeric:tabular-nums}
-  .chapitres .temps svg{width:12px; height:12px; fill:currentColor; stroke:none}
-  .chapitres b{display:block; font-weight:600}
-  .chapitres small{display:block; color:var(--gris); font-size:.9rem; line-height:1.4}
-  .video-note{font-size:.9rem; color:var(--gris)}
-  .captures-tete{display:flex; justify-content:space-between; align-items:end; gap:20px; flex-wrap:wrap; margin-bottom:26px}
-  .captures-tete h3{font-size:1.45rem}
-  .captures-tete p{color:var(--gris); margin-top:4px}
+  /* 5. Fiabilité */
+  .fiabilite{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0 64px; border-top:1px solid var(--encre)}
+  @media (max-width:860px){ .fiabilite{grid-template-columns:minmax(0,1fr)} }
+  .bloc{padding-block:30px; border-bottom:1px solid var(--filet)}
+  .bloc h3{margin-bottom:14px}
+  .bloc ul{list-style:none; padding:0; display:grid; gap:10px}
+  .bloc li{color:var(--gris)}
+  .bloc li b{color:var(--encre); font-weight:600}
+  .bloc .contact{margin-top:14px; font-size:.95rem; color:var(--gris)}
+  .bloc .contact span{user-select:all; color:var(--encre)}
 
-  /* Lien « Voir la démo » de l'ouverture */
-  .lien-video{display:inline-flex; align-items:center; gap:10px; text-decoration:none; font-weight:600}
-  .lien-video .lecture{width:44px; height:44px; border-radius:50%; background:var(--vert-clair); color:var(--vert); display:grid; place-items:center; transition:background .15s, color .15s}
-  .lien-video .lecture svg{width:16px; height:16px; fill:currentColor; margin-left:2px}
-  .lien-video:hover .lecture{background:var(--vert); color:#fff}
-  .lien-video small{display:block; font-weight:500; font-size:.84rem; color:var(--gris)}
+  /* 6. Le projet et l'équipe */
+  .projet{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:64px; align-items:start}
+  @media (max-width:860px){ .projet{grid-template-columns:minmax(0,1fr); gap:44px} }
+  .projet .texte p{margin-top:16px; color:var(--gris); font-size:1.06rem; max-width:32em}
+  .projet .texte p.prix{color:var(--encre); font-weight:600}
+  .projet .texte sup{font-size:.68em; line-height:0}
+  .equipe{display:grid; gap:0; border-top:1px solid var(--filet)}
+  .membre{display:grid; grid-template-columns:96px minmax(0,1fr); gap:22px; align-items:center; padding-block:24px; border-bottom:1px solid var(--filet)}
+  .membre img{width:96px; height:96px; border-radius:50%; object-fit:cover; background:var(--vert-pale)}
+  .membre h3{font-size:1.25rem}
+  .membre .role{color:var(--vert); font-weight:600; margin-top:2px}
+  .membre .detail{color:var(--gris); font-size:.95rem; margin-top:2px}
 
-  /* Pourquoi Mariama */
-  .pourquoi{background:var(--vert-fonce); color:var(--sur-vert)}
-  .pourquoi .surtitre{color:var(--jaune)}
-  .pourquoi .tete p{color:var(--sur-vert-doux)}
-  .pourquoi .tete.large{max-width:780px}
-  .pourquoi .engagement{margin-top:8px; padding-left:18px; border-left:3px solid var(--jaune); color:#fff !important; font-weight:600; font-size:1.18rem; line-height:1.5}
-  .valeurs{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:0; list-style:none; padding:0; border-top:1px solid rgba(255,255,255,.16)}
-  @media (max-width:900px){ .valeurs{grid-template-columns:repeat(2, minmax(0,1fr))} }
-  @media (max-width:520px){ .valeurs{grid-template-columns:minmax(0,1fr)} }
-  .valeurs li{padding:30px 26px 6px 0; display:grid; gap:10px; align-content:start}
-  .valeurs .ico{width:30px; height:30px; color:var(--jaune); stroke-width:1.6}
-  .valeurs h3{font-size:1.4rem; color:#fff}
-  .valeurs p{color:var(--sur-vert-doux)}
+  /* 7. Contact */
+  .contact-final{background:var(--vert); color:#fff}
+  @media (prefers-color-scheme: dark){ .contact-final{background:#063A1F} }
+  .contact-final .colonne{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:48px; align-items:center}
+  @media (max-width:760px){ .contact-final .colonne{grid-template-columns:minmax(0,1fr)} }
+  .contact-final h2{color:#fff}
+  .contact-final p{margin-top:14px; color:#CFE0D5; font-size:1.08rem; max-width:30em}
+  .contact-final .actions{display:flex; flex-wrap:wrap; align-items:center; gap:16px 24px; margin-top:30px}
+  .contact-final .btn-wa{background:#fff; color:var(--vert)}
+  @media (prefers-color-scheme: dark){ .contact-final .btn-wa{color:#063A1F} }
+  .contact-final .btn-wa:hover{background:#E8F0EA}
+  .contact-final .copier{color:#fff; border-color:rgba(255,255,255,.4)}
+  .contact-final .mail{margin-top:22px; font-size:.95rem; color:#CFE0D5}
+  .contact-final .mail span{user-select:all; color:#fff}
+  .qr{display:grid; justify-items:center; gap:10px; font-size:.85rem; color:#CFE0D5}
+  .qr .carre{width:168px; height:168px; padding:10px; background:#fff; border-radius:8px}
+  .qr .carre svg{width:100%; height:100%; display:block}
+  @media (max-width:760px){ .qr{display:none} }
 
-  /* Fiabilité */
-  .sources{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px}
-  @media (max-width:760px){ .sources{grid-template-columns:minmax(0,1fr)} }
-  .source{background:var(--surface); border-radius:var(--rayon); padding:26px; display:grid; grid-template-columns:44px minmax(0,1fr); gap:4px 16px; align-content:start}
-  .source .rond{grid-row:span 2; width:44px; height:44px; border-radius:12px; background:var(--vert-clair); color:var(--vert); display:grid; place-items:center}
-  .source p{color:var(--gris); font-size:.98rem}
-  .source p b{color:var(--encre); font-weight:600}
-  .bas-fiabilite{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:20px; margin-top:20px}
-  @media (max-width:860px){ .bas-fiabilite{grid-template-columns:minmax(0,1fr)} }
-  .limites,.donnees{border-radius:var(--rayon); padding:28px}
-  .limites{background:var(--surface)}
-  .limites h3,.donnees h3{margin-bottom:14px}
-  .limites ul{list-style:none; padding:0; display:grid; gap:12px}
-  .limites li{display:grid; grid-template-columns:22px minmax(0,1fr); gap:12px; color:var(--gris)}
-  .limites li .ico{width:20px; height:20px; color:var(--jaune-texte); margin-top:3px}
-  .limites li b{color:var(--encre); font-weight:600}
-  .donnees{background:var(--vert-clair)}
-  .donnees p{color:var(--encre); font-size:.98rem}
-  .donnees p + p{margin-top:10px}
-  .donnees .contact{color:var(--gris)}
-
-  /* Équipe */
-  .equipe{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; max-width:900px}
-  @media (max-width:700px){ .equipe{grid-template-columns:minmax(0,1fr)} }
-  .membre{background:var(--fond); border-radius:var(--rayon); padding:28px; display:grid; grid-template-columns:112px minmax(0,1fr); gap:22px; align-items:center}
-  .photo{width:112px; height:112px; border-radius:28px; background:var(--vert-clair); color:var(--vert); display:grid; place-items:center; font-family:var(--f-titre); font-weight:800; font-size:1.6rem; overflow:hidden}
-  .photo picture{display:block; width:100%; height:100%}
-  .photo img{width:100%; height:100%; object-fit:cover}
-  @media (max-width:420px){ .membre{grid-template-columns:88px minmax(0,1fr); padding:22px; gap:18px} .photo{width:88px; height:88px; border-radius:22px} }
-  .membre h3{font-size:1.3rem}
-  .membre .role{color:var(--vert); font-weight:600; margin-top:4px}
-  .membre .detail{color:var(--gris); font-size:.96rem; margin-top:2px}
-  .concours{margin-top:26px; color:var(--gris)}
-
-  /* Appel final */
-  .final{background:var(--plein); color:var(--sur-vert); border-radius:28px; padding:64px 40px; display:grid; justify-items:center; text-align:center; gap:16px}
-  @media (max-width:560px){ .final{padding:48px 22px; border-radius:24px} }
-  .final h2{color:#fff}
-  .final p{color:var(--sur-vert-doux); max-width:32em; font-size:1.08rem}
-  .final .actions{justify-content:center; margin-top:10px}
-  .final .num{color:#fff}
-  .final .copier{background:transparent; border-color:rgba(255,255,255,.35); color:#fff}
-
-  footer{padding-block:36px 48px; border-top:1px solid var(--trait); color:var(--gris); font-size:.92rem}
-  footer .colonne{display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 32px}
-  footer b{color:var(--encre)}
+  footer{padding-block:32px 40px; font-size:.88rem; color:var(--gris)}
+  footer .colonne{display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 28px}
   footer nav{display:flex; flex-wrap:wrap; gap:6px 20px}
   footer a{text-decoration:none} footer a:hover{color:var(--encre)}
 
-  /* Bouton WhatsApp flottant (discret) */
-  .flottant{position:fixed; z-index:20; right:calc(18px + env(safe-area-inset-right, 0px)); bottom:calc(18px + env(safe-area-inset-bottom, 0px));
-            width:56px; height:56px; border-radius:50%; background:var(--wa); color:#fff; display:grid; place-items:center;
-            box-shadow:0 6px 18px rgba(0,0,0,.18); transition:background .15s, opacity .2s, transform .2s}
-  .flottant:hover{background:var(--wa-survol)}
+  /* Bouton WhatsApp flottant, sur mobile seulement */
+  .flottant{position:fixed; z-index:20; right:calc(16px + env(safe-area-inset-right, 0px)); bottom:calc(16px + env(safe-area-inset-bottom, 0px)); width:56px; height:56px; border-radius:50%; background:var(--wa); color:#fff; display:none; place-items:center; box-shadow:0 6px 16px rgba(0,0,0,.18); transition:opacity .2s, transform .2s}
   .flottant svg{width:28px; height:28px}
-  .flottant.cache{opacity:0; transform:translateY(12px); pointer-events:none}
-
-  /* ---------- Refonte 08/12 : finitions ---------- */
-  .ouverture{position:relative; background:
-      radial-gradient(900px 480px at 88% 8%, color-mix(in srgb, var(--jaune) 16%, transparent), transparent 60%),
-      radial-gradient(760px 520px at -8% 100%, color-mix(in srgb, var(--vert) 12%, transparent), transparent 62%), var(--fond)}
-  .ouverture::after{content:""; position:absolute; inset:auto 0 0 0; height:1px; background:var(--trait)}
-  .pastille.prix{background:var(--vert); color:#fff; border-color:var(--vert); box-shadow:0 6px 18px color-mix(in srgb, var(--vert) 22%, transparent)}
-  .pastille.prix .onde{background:rgba(255,255,255,.14)}
-  .pastille.prix b{color:var(--jaune)}
-  .ouverture h1 .accent{color:var(--vert); position:relative; white-space:nowrap}
-  .ouverture h1 .accent::after{content:""; position:absolute; left:0; right:0; bottom:.04em; height:.16em; border-radius:99px; background:var(--jaune); opacity:.85; z-index:-1}
-  .ouverture h1{position:relative; z-index:0}
-  .telephone{box-shadow:0 0 0 1px #2A332D inset, 0 30px 60px rgba(4,71,36,.22), 0 8px 18px rgba(4,71,36,.10)}
-
-  .chiffres{background:var(--surface); border-bottom:1px solid var(--trait)}
-  .chiffres .colonne{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:0}
-  .chiffres div.c{padding:30px 22px; display:grid; gap:4px; border-left:1px solid var(--trait)}
-  .chiffres div.c:first-child{border-left:none; padding-left:0}
-  .chiffres b{font-family:var(--f-titre); font-size:clamp(2rem, 3.6vw, 2.7rem); font-weight:800; letter-spacing:-.03em; color:var(--vert); line-height:1}
-  .chiffres b i{font-style:normal; color:var(--jaune)}
-  .chiffres span{color:var(--gris); font-size:.95rem; line-height:1.4}
-  @media (max-width:760px){ .chiffres .colonne{grid-template-columns:repeat(2, minmax(0,1fr))} .chiffres div.c{padding:22px 16px; border-left:none; border-top:1px solid var(--trait)} .chiffres div.c:nth-child(-n+2){border-top:none} .chiffres div.c:nth-child(odd){padding-left:0} }
-
-  .carte{border:1px solid var(--trait); transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease; position:relative; overflow:hidden}
-  .carte::before{content:""; position:absolute; left:0; top:0; right:0; height:4px; background:linear-gradient(90deg, var(--vert), var(--jaune)); opacity:0; transition:opacity .2s}
-  .carte:hover{transform:translateY(-4px); box-shadow:var(--ombre); border-color:color-mix(in srgb, var(--vert) 30%, var(--trait))}
-  .carte:hover::before{opacity:1}
-  .source,.limites,.decisions{border:1px solid var(--trait)}
-  .etapes .rond{box-shadow:0 10px 24px color-mix(in srgb, var(--vert) 25%, transparent)}
-  .pourquoi{position:relative; overflow:hidden; background:radial-gradient(700px 400px at 100% 0%, rgba(252,176,2,.12), transparent 60%), var(--vert-fonce)}
-  .final{position:relative; overflow:hidden; background:radial-gradient(600px 300px at 100% 0%, rgba(252,176,2,.18), transparent 60%), radial-gradient(500px 300px at 0% 100%, rgba(255,255,255,.07), transparent 60%), var(--plein)}
-  .final .barres{display:flex; gap:7px; align-items:center; height:46px; margin-bottom:4px}
-  .final .barres i{display:block; width:9px; border-radius:9px; background:var(--jaune)}
-  .final .barres i:nth-child(1){height:18px}.final .barres i:nth-child(2){height:32px}.final .barres i:nth-child(3){height:46px}.final .barres i:nth-child(4){height:28px}.final .barres i:nth-child(5){height:14px}
-  .membre{border:1px solid var(--trait)}
-  .membre .photo{box-shadow:0 0 0 4px var(--surface), 0 0 0 6px var(--jaune)}
-  .concours{display:inline-flex; align-items:center; gap:12px; margin-top:28px; padding:12px 18px; border-radius:16px; background:var(--vert-clair); color:var(--encre); font-weight:600}
-  .concours .trophee{width:34px; height:34px; border-radius:50%; background:var(--jaune); color:#3A2A02; display:grid; place-items:center; font-weight:800; font-size:.8rem; flex:none}
-
-  footer{background:var(--vert-fonce); color:#C8DDCF; border-top:none; padding-block:56px 40px}
-  footer .colonne{display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr); gap:32px; align-items:start}
-  @media (max-width:760px){ footer .colonne{grid-template-columns:minmax(0,1fr)} }
-  footer b{color:#fff}
-  footer .marque-pied{display:flex; align-items:center; gap:12px; margin-bottom:12px}
-  footer .marque-pied svg{width:42px; height:42px}
-  footer .marque-pied b{font-family:var(--f-titre); font-size:1.4rem; font-weight:800}
-  footer h4{margin:0 0 12px; font-family:var(--f-titre); color:#fff; font-size:1rem; letter-spacing:-.01em}
-  footer nav{display:grid; gap:8px}
-  footer a{color:#C8DDCF} footer a:hover{color:var(--jaune)}
-  footer .bas{grid-column:1 / -1; border-top:1px solid rgba(255,255,255,.12); padding-top:20px; margin-top:8px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:.86rem; color:#9FBBA9}
+  .flottant.cache{opacity:0; transform:translateY(10px); pointer-events:none}
+  @media (max-width:900px){ .flottant{display:grid} }
 </style>
 </head>
 <body>
@@ -385,22 +252,8 @@
       <path d="M16 3.5C9.1 3.5 3.5 9 3.5 15.8c0 2.3.6 4.4 1.8 6.3L3.6 28.5l6.6-1.7c1.8 1 3.8 1.5 5.8 1.5 6.9 0 12.5-5.5 12.5-12.3S22.9 3.5 16 3.5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
       <path transform="translate(8.6 8.4) scale(.62)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
     </symbol>
-    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2.8h8l4.2 4.2v14.2H6z"/><path d="M14 2.8V7h4.2M9.2 12h6M9.2 15.4h6M9.2 18.6h3.4"/></symbol>
-    <symbol id="i-meteo" viewBox="0 0 24 24"><path d="M7 15.5a4.3 4.3 0 0 1 .5-8.6 5.6 5.6 0 0 1 10.6 1.9A3.4 3.4 0 0 1 17.4 15.5z"/><path d="M8.5 19l-.8 2.2M12.5 19l-.8 2.2M16.5 19l-.8 2.2"/></symbol>
-    <symbol id="i-agri" viewBox="0 0 24 24"><path d="M12 21.5V11"/><path d="M12 12c0-4.3 3-6.9 7.8-6.9 0 4.7-3 6.9-7.8 6.9zM12 14.6c0-3.5-2.6-6-6.9-6 0 3.9 2.6 6 6.9 6z"/><path d="M7 21.5h10"/></symbol>
-    <symbol id="i-lieu" viewBox="0 0 24 24"><path d="M12 21.5s7-6.3 7-11.8a7 7 0 0 0-14 0c0 5.5 7 11.8 7 11.8z"/><circle cx="12" cy="9.7" r="2.6"/></symbol>
-    <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M5.5 2.8h8.5l4.5 4.5v13.9h-13z"/><path d="M14 2.8v4.5h4.5"/><path d="M8.5 16.5l2.3-2.6 1.9 1.8 3-3.8"/></symbol>
-    <symbol id="i-ouvrir" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></symbol>
-    <symbol id="i-micro" viewBox="0 0 24 24"><rect x="9" y="2.8" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v3.7"/></symbol>
-    <symbol id="i-reponse" viewBox="0 0 24 24"><path d="M4 5.5h16v10H9.5L5.5 19v-3.5H4z"/><path d="M8.5 9.5v2M11 8.5v4M13.5 9v3M16 10v1"/></symbol>
-    <symbol id="i-acces" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M9.5 12l2 2 3.5-4"/></symbol>
-    <symbol id="i-langues" viewBox="0 0 24 24"><path d="M3.5 5h9M8 3v2M5.5 5c.8 3.4 3 6 6 7.4M10.5 5c-.9 3.7-3.4 6.6-7 8"/><path d="M12.5 21l4-10 4 10M14 17.5h5"/></symbol>
-    <symbol id="i-vocal" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/></symbol>
-    <symbol id="i-source" viewBox="0 0 24 24"><path d="M4 4.5h6.5a2.5 2.5 0 0 1 2.5 2.5v13a2 2 0 0 0-2-2H4z"/><path d="M20 4.5h-6.5A2.5 2.5 0 0 0 11 7"/><path d="M13 20a2 2 0 0 1 2-2h5V4.5"/></symbol>
-    <symbol id="i-verif" viewBox="0 0 24 24"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.3-7.5 9.8-4.3-1.5-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.6 12l2.3 2.3 4.6-4.8"/></symbol>
-    <symbol id="i-attention" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.4v.1"/></symbol>
     <symbol id="i-lecture" viewBox="0 0 24 24"><path d="M7 4.6v14.8c0 .8.9 1.3 1.6.9l11.6-7.4c.6-.4.6-1.3 0-1.7L8.6 3.7C7.9 3.3 7 3.8 7 4.6z"/></symbol>
-    <symbol id="i-gauche"viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+    <symbol id="i-gauche" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
     <symbol id="i-droite" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-fermer" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
@@ -415,334 +268,248 @@
         <path d="M256 92c-98 0-178 66-178 148 0 46 25 87 65 114l-17 70c-2 8 7 14 14 9l78-50c12 3 25 4 38 4 98 0 178-66 178-147S354 92 256 92z" fill="#FFFFFF"/>
         <g fill="#FCB002"><rect x="163" y="206" width="26" height="70" rx="13"/><rect x="207" y="170" width="26" height="142" rx="13"/><rect x="251" y="140" width="26" height="202" rx="13"/><rect x="295" y="178" width="26" height="126" rx="13"/><rect x="339" y="212" width="26" height="58" rx="13"/></g>
       </svg>
-      <span><b>Mariama</b><small>un projet Xamle</small></span>
+      <b>Mariama</b><small>par Xamle</small>
     </a>
     <nav aria-label="Navigation principale">
       <ul class="menu" id="menu" hidden>
-        <li><a href="#accueil">Accueil</a></li>
-        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#demonstration">Démonstration</a></li>
         <li><a href="#fiabilite">Fiabilité</a></li>
-        <li><a href="#equipe">Équipe</a></li>
+        <li><a href="#projet">Le projet</a></li>
       </ul>
     </nav>
     <a class="btn-wa petit" href="https://wa.me/221781477849?text=Bonjour%20Mariama" target="_blank" rel="noopener">
-      <svg aria-hidden="true"><use href="#i-wa"/></svg><span class="txt-long">Discuter sur WhatsApp</span><span class="txt-court">Discuter</span>
+      <svg aria-hidden="true"><use href="#i-wa"/></svg><span class="long">Écrire à Mariama</span><span class="court">WhatsApp</span>
     </a>
     <button class="bascule" id="bascule" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
-      <svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg aria-hidden="true"><use href="#i-menu"/></svg>
     </button>
   </div>
 </header>
 
 <main>
-  <!-- ========== Accueil ========== -->
-  <section class="ouverture" id="accueil" aria-labelledby="titre-accueil">
+  <!-- 1. Accueil -->
+  <section class="accueil" id="accueil" aria-labelledby="titre-accueil">
     <div class="colonne">
       <div>
-        <span class="pastille prix"><span class="onde" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span><b>1<sup>er</sup> du thème</b> · Finaliste du P.A.S Challenge 2026</span></span>
-        <h1 id="titre-accueil">Les informations essentielles, <span class="accent">dans votre langue.</span></h1>
-        <p class="sous-titre">Vos démarches. Votre météo. Votre agriculture.</p>
-        <p class="description">Mariama vous accompagne sur WhatsApp, en français et en wolof. Écrivez-lui ou envoyez un message vocal pour obtenir des informations utiles et des réponses adaptées à vos besoins.</p>
+        <h1 id="titre-accueil">Demandez à Mariama, sur WhatsApp.</h1>
+        <p class="chapo">Démarches administratives, météo et conseils agricoles pour le Sénégal. Écrivez ou envoyez un vocal, en wolof ou en français.</p>
         <div class="actions">
           <a class="btn-wa grand" href="https://wa.me/221781477849?text=Bonjour%20Mariama" target="_blank" rel="noopener">
-            <svg aria-hidden="true"><use href="#i-wa"/></svg>Discuter avec Mariama sur WhatsApp
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Discuter avec Mariama
           </a>
-          <div class="numero">
-            <span class="num" id="numero">+221 78 147 78 49</span>
-            <button class="copier" type="button" data-cible="numero">Copier</button>
-          </div>
-          <a class="lien-video" href="#video" id="voir-video">
-            <span class="lecture"><svg aria-hidden="true"><use href="#i-lecture"/></svg></span>
-            <span>Voir la démo en vidéo<small>1 min 40, avec le son</small></span>
-          </a>
+          <a class="lien-video" href="#video" id="voir-video"><span><svg aria-hidden="true"><use href="#i-lecture"/></svg></span>Voir la démo, 1 min 40</a>
         </div>
-        <ul class="domaines-cles" aria-label="Domaines couverts">
-          <li><a href="#carte-demarches"><span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></span>Services publics</a></li>
-          <li><a href="#carte-meteo"><span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-meteo"/></svg></span>Météo et alertes</a></li>
-          <li><a href="#carte-agriculture"><span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-agri"/></svg></span>Agriculture</a></li>
-        </ul>
+        <p class="distinction"><b>Finaliste du P.A.S Challenge 2026</b>, 1<sup>er</sup> du thème « Langues africaines ».</p>
       </div>
+      <figure class="vitrine">
+        <div class="telephone">
+          <picture><source srcset="captures/demarche_wolof.webp" type="image/webp"><img src="captures/demarche_wolof.jpg" alt="Conversation WhatsApp : une question vocale en wolof, la réponse vocale de Mariama et le lien vers Sénégal Services." width="384" height="832" fetchpriority="high" decoding="async"></picture>
+        </div>
+        <figcaption>Capture réelle : une question vocale en wolof sur l'état civil, la réponse en vocal et sa source.</figcaption>
+      </figure>
+    </div>
 
-      <div class="vitrine">
-        <div class="telephone arriere" aria-hidden="true">
-          <picture><source srcset="captures/meteo.webp" type="image/webp"><img src="captures/meteo.jpg" alt="" width="384" height="832" decoding="async"></picture>
-        </div>
-        <div class="telephone avant">
-          <picture><source srcset="captures/demarche_wolof.webp" type="image/webp"><img src="captures/demarche_wolof.jpg" alt="Capture WhatsApp : une question vocale en wolof, la réponse vocale de Mariama et le lien vers Sénégal Services." width="384" height="832" fetchpriority="high" decoding="async"></picture>
-        </div>
-        <div class="bulle-info" aria-hidden="true"><svg class="ico"><use href="#i-micro"/></svg>Question et réponse en vocal, en wolof</div>
+    <div class="chiffres" aria-label="Mariama en chiffres">
+      <div class="colonne">
+        <dl>
+          <div><dt>537</dt><dd>fiches de démarches, tirées de sources officielles</dd></div>
+          <div><dt>63</dt><dd>structures publiques de Dakar localisées sur la carte</dd></div>
+          <div><dt>49</dt><dd>localités pour la météo et les alertes</dd></div>
+          <div><dt>20</dt><dd>cultures avec leur fiche technique</dd></div>
+        </dl>
+        <p class="date">Chiffres au 8 décembre 2026, d'après les données du projet.</p>
       </div>
     </div>
   </section>
 
-  <!-- ========== Chiffres ========== -->
-  <section class="chiffres" aria-label="Mariama en chiffres" style="padding-block:0">
+  <!-- 2. Comment ça marche -->
+  <section id="comment" aria-labelledby="titre-comment">
     <div class="colonne">
-      <div class="c"><b>537</b><span>fiches de démarches administratives, sources citées</span></div>
-      <div class="c"><b>49</b><span>localités couvertes par la météo et les alertes</span></div>
-      <div class="c"><b>20</b><span>cultures avec leur fiche technique en PDF</span></div>
-      <div class="c"><b>2</b><span>langues, le wolof et le français, à l'écrit comme à la voix</span></div>
-    </div>
-  </section>
-
-  <!-- ========== Comment ça marche ========== -->
-  <section class="blanc" id="comment" aria-labelledby="titre-comment">
-    <div class="colonne">
-      <div class="tete centre">
-        <span class="surtitre">Comment ça marche</span>
-        <h2 id="titre-comment">Trois étapes, depuis votre téléphone</h2>
-        <p>Pas besoin de savoir lire ni écrire : une note vocale suffit.</p>
+      <div class="intro">
+        <h2 id="titre-comment">Comment ça marche</h2>
+        <p>Pas besoin de savoir lire : une note vocale suffit.</p>
       </div>
       <ol class="etapes">
         <li>
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-ouvrir"/></svg><b>1</b></span>
-          <h3>Ouvrez WhatsApp</h3>
-          <p>Touchez le bouton vert ou enregistrez le +221 78 147 78 49 dans vos contacts.</p>
+          <span class="n">1</span>
+          <h3>Ouvrez la conversation</h3>
+          <p>Touchez le bouton vert ou enregistrez le <span class="num">+221 78 147 78 49</span>.</p>
+          <div class="fragment"><picture><source srcset="etapes/1_contact.webp" type="image/webp"><img src="etapes/1_contact.jpg" alt="En-tête de la conversation WhatsApp avec Mariama." width="384" height="70" loading="lazy" decoding="async"></picture></div>
         </li>
         <li>
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-micro"/></svg><b>2</b></span>
-          <h3>Écrivez ou parlez</h3>
-          <p>Posez votre question par écrit ou en message vocal, en wolof ou en français.</p>
+          <span class="n">2</span>
+          <h3>Posez votre question</h3>
+          <p>Par écrit ou en vocal, en wolof ou en français.</p>
+          <div class="fragment"><picture><source srcset="etapes/2_question.webp" type="image/webp"><img src="etapes/2_question.jpg" alt="Une question envoyée en message vocal." width="384" height="84" loading="lazy" decoding="async"></picture></div>
         </li>
         <li>
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-reponse"/></svg><b>3</b></span>
+          <span class="n">3</span>
           <h3>Recevez la réponse</h3>
-          <p>Mariama répond dans votre langue, par écrit, et en vocal si vous lui avez parlé.</p>
+          <p>Dans votre langue, en vocal si vous avez parlé, avec la source.</p>
+          <div class="fragment"><picture><source srcset="etapes/3_reponse.webp" type="image/webp"><img src="etapes/3_reponse.jpg" alt="La réponse vocale de Mariama, suivie du lien de la source Sénégal Services." width="384" height="196" loading="lazy" decoding="async"></picture></div>
         </li>
       </ol>
-      <p class="sans-install"><svg class="ico" aria-hidden="true"><use href="#i-acces"/></svg>Aucune application supplémentaire à installer : tout se passe dans WhatsApp.</p>
     </div>
   </section>
 
-  <!-- ========== Fonctionnalités ========== -->
-  <section id="fonctionnalites" aria-labelledby="titre-fonctionnalites" class="blanc" style="padding-top:0">
+  <!-- 3. Services -->
+  <section class="blanc" id="services" aria-labelledby="titre-services">
     <div class="colonne">
-      <div class="tete">
-        <span class="surtitre">Fonctionnalités</span>
-        <h2 id="titre-fonctionnalites">Ce que Mariama sait faire</h2>
-        <p>Cinq services pensés pour la vie de tous les jours au Sénégal, à la ville comme au champ.</p>
+      <div class="intro">
+        <h2 id="titre-services">Ce que Mariama sait faire</h2>
+        <p>Cinq services, et pour chacun une question qu'on peut lui poser.</p>
       </div>
-      <div class="cartes">
-        <article class="carte" id="carte-demarches">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></span>
+      <div class="services">
+        <div class="service">
           <h3>Démarches administratives</h3>
-          <p>Les étapes, les pièces à fournir et où s'adresser.</p>
-          <ul class="points"><li>État civil</li><li>Carte nationale d'identité</li><li>Passeport</li><li>Formalités et documents nécessaires</li></ul>
-          <div class="exemple"><span>Exemple</span><q>Comment obtenir un extrait de naissance ?</q></div>
-        </article>
-        <article class="carte" id="carte-meteo">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-meteo"/></svg></span>
-          <h3>Météo et alertes</h3>
-          <p>Les prévisions des prochains jours, avec un graphique, et des alertes sur abonnement.</p>
-          <ul class="points"><li>Prévisions locales</li><li>Alertes de fortes pluies</li><li>Forte chaleur</li><li>Vent fort</li></ul>
-          <div class="exemple"><span>Exemple</span><q>Dina taw ëllëg ci Kaolack ?</q></div>
-        </article>
-        <article class="carte" id="carte-agriculture">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-agri"/></svg></span>
-          <h3>Conseils agricoles</h3>
-          <p>Des conseils adaptés au contexte sénégalais : semis, pluie, eau, chaleur, récolte et stockage.</p>
-          <ul class="points"><li>Conseils adaptés aux cultures sénégalaises</li><li>Itinéraires techniques</li><li>Informations issues de fiches techniques</li><li>Validation par un ingénieur agronome</li></ul>
-          <div class="exemple"><span>Exemple</span><q>Quand semer la tomate ?</q></div>
-        </article>
-        <article class="carte" id="carte-localisation">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-lieu"/></svg></span>
-          <h3>Localisation</h3>
-          <p>L'adresse d'un service public, avec le lien de la carte quand il est disponible.</p>
-          <ul class="points"><li>Adresses de services publics</li><li>Liens vers la carte pour s'y rendre</li></ul>
-          <div class="exemple"><span>Exemple</span><q>Où se trouve l'Hôtel de Ville de Dakar ?</q></div>
-        </article>
-        <article class="carte" id="carte-fiches">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-pdf"/></svg></span>
-          <h3>Fiches techniques</h3>
-          <p>Des fiches par culture (oignon, tomate, piment, gombo, riz et d'autres), à recevoir en PDF quand elles sont disponibles.</p>
-          <ul class="points"><li>Fiches agricoles par culture</li><li>Documents PDF envoyés dans WhatsApp</li></ul>
-          <div class="exemple"><span>Exemple</span><q>Je veux la fiche technique de l'oignon.</q></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== Climat et agriculture ========== -->
-  <section class="climat" id="climat" aria-labelledby="titre-climat">
-    <div class="colonne">
-      <div class="climat-texte">
-        <div class="tete">
-          <span class="surtitre">Climat et agriculture</span>
-          <h2 id="titre-climat">Avec le changement climatique, la météo devient un outil de travail</h2>
+          <p>Les pièces à fournir, les étapes et où aller : extrait de naissance, carte d'identité, passeport et d'autres.</p>
+          <q class="bulle">Comment obtenir un extrait de naissance&nbsp;?</q>
         </div>
-        <p>Pluies qui arrivent plus tôt ou plus tard que prévu, pauses sèches en pleine saison, fortes chaleurs, vents violents, orages soudains : avec le changement climatique, tout peut arriver, et le calendrier d'hier ne suffit plus.</p>
-        <p>Les agriculteurs doivent suivre la météo de près pour décider du bon moment pour semer, mettre de l'engrais, traiter leurs cultures, irriguer ou récolter. Une décision prise un jour trop tôt ou trop tard peut coûter une partie de la récolte.</p>
-        <p class="climat-fort">Mariama leur apporte ces informations sur WhatsApp, dans leur langue, au moment où ils en ont besoin.</p>
-        <ul class="aide">
-          <li><svg class="ico" aria-hidden="true"><use href="#i-meteo"/></svg><span><b>Prévisions des prochains jours</b> en texte, en vocal et en graphique.</span></li>
-          <li><svg class="ico" aria-hidden="true"><use href="#i-attention"/></svg><span><b>Alertes</b> en cas de fortes pluies, de forte chaleur ou de vent fort, avec les précautions à prendre.</span></li>
-          <li><svg class="ico" aria-hidden="true"><use href="#i-agri"/></svg><span><b>Conseils agricoles</b> à demander à tout moment : pluie, chaleur, semis, récolte.</span></li>
-        </ul>
+        <div class="service">
+          <h3>Météo et alertes</h3>
+          <p>Les prévisions en graphique sur 7 jours. Sur abonnement, une alerte en cas de fortes pluies, de forte chaleur ou de vent fort, avec la précaution à prendre.</p>
+          <q class="bulle" lang="wo">Dina taw ëllëg ci Kaolack&nbsp;?</q>
+        </div>
+        <div class="service">
+          <h3>Conseils agricoles</h3>
+          <p>Semis, pluie, irrigation, récolte et stockage. Des conseils validés par un ingénieur agronome.</p>
+          <q class="bulle">Quand semer la tomate&nbsp;?</q>
+        </div>
+        <div class="service">
+          <h3>Localisation</h3>
+          <p>L'adresse d'un service public, avec le lien de la carte quand il existe.</p>
+          <q class="bulle">Où se trouve l'Hôtel de Ville de Dakar&nbsp;?</q>
+        </div>
+        <div class="service">
+          <h3>Fiches techniques</h3>
+          <p>La fiche d'une culture (oignon, tomate, piment, gombo, riz et d'autres), envoyée en PDF dans WhatsApp.</p>
+          <q class="bulle">Je veux la fiche technique de l'oignon.</q>
+        </div>
       </div>
-      <div class="decisions">
-        <h3>Ce que la météo aide à décider</h3>
-        <p class="decisions-intro">Exemples de conseils que Mariama peut donner, validés par l'ingénieur agronome Gora Thiam.</p>
-        <ul>
-          <li><b>Semer</b><q>Attendez les premières bonnes pluies avant de semer.</q></li>
-          <li><b>Fertiliser</b><q>Une forte pluie est annoncée : ne mettez pas d'engrais aujourd'hui.</q></li>
-          <li><b>Protéger les cultures</b><q>Surveillez les feuilles après la pluie : l'humidité favorise les maladies.</q></li>
-          <li><b>Irriguer</b><q>La pluie a été faible : irriguez pour maintenir l'humidité du sol.</q></li>
-          <li><b>Récolter et ranger</b><q>Un orage est annoncé cet après-midi : rentrez vos outils et protégez vos récoltes.</q></li>
-        </ul>
-        <p class="decisions-note">Pour le choix d'un produit de traitement, Mariama ne recommande aucun produit : elle oriente vers l'ANCAR ou la Direction de la protection des végétaux.</p>
-      </div>
+      <p class="note">Pour un produit de traitement, Mariama ne recommande rien : elle oriente vers l'ANCAR ou la Direction de la protection des végétaux.</p>
     </div>
   </section>
 
-  <!-- ========== Démonstration ========== -->
-  <section id="demonstration" class="blanc" aria-labelledby="titre-demo">
+  <!-- 4. Démonstration -->
+  <section id="demonstration" aria-labelledby="titre-demo">
     <div class="colonne">
-      <div class="tete">
-        <span class="surtitre">Démonstration</span>
-        <h2 id="titre-demo">Mariama, dans de vraies conversations</h2>
-        <p>Une vidéo et des captures d'écran de conversations réelles sur WhatsApp.</p>
+      <div class="intro">
+        <h2 id="titre-demo">Démonstration</h2>
+        <p>Une conversation réelle, filmée sur un téléphone, puis des captures de chaque service.</p>
       </div>
-
-      <div class="video-demo" id="video">
-        <div class="video-cadre">
+      <div class="demo" id="video">
+        <div class="video">
           <video id="video-demo" controls playsinline preload="none" poster="video/mariama_demo_apercu.jpg" width="720" height="1280" aria-describedby="video-desc">
             <source src="video/mariama_demo.mp4" type="video/mp4">
             Votre navigateur ne peut pas lire cette vidéo. <a href="video/mariama_demo.mp4">Télécharger la vidéo</a>.
           </video>
         </div>
-        <div class="video-texte">
-          <span class="badge-video"><svg class="ico" aria-hidden="true" style="width:14px;height:14px"><use href="#i-vocal"/></svg>Vidéo · 1 min 40 · avec le son</span>
-          <h3>Mariama en action, du début à la fin</h3>
-          <p id="video-desc">Une vraie conversation filmée sur un téléphone : des questions vocales en wolof, les réponses vocales de Mariama, puis la carte, la météo, les alertes et une fiche technique en PDF.</p>
-          <ol class="chapitres" aria-label="Chapitres de la vidéo">
-            <li><button type="button" data-t="3"><span class="temps"><svg aria-hidden="true"><use href="#i-lecture"/></svg>0:03</span><span><b>Démarche en wolof</b><small>Une question vocale sur l'extrait de naissance, la réponse vocale et le lien Sénégal Services.</small></span></button></li>
-            <li><button type="button" data-t="25"><span class="temps"><svg aria-hidden="true"><use href="#i-lecture"/></svg>0:25</span><span><b>Trouver la mairie</b><small>Une question vocale, puis le lien de la carte vers l'Hôtel de Ville de Dakar.</small></span></button></li>
-            <li><button type="button" data-t="46"><span class="temps"><svg aria-hidden="true"><use href="#i-lecture"/></svg>0:46</span><span><b>Météo de Dakar</b><small>Les prévisions en texte, puis le graphique sur 7 jours.</small></span></button></li>
-            <li><button type="button" data-t="53"><span class="temps"><svg aria-hidden="true"><use href="#i-lecture"/></svg>0:53</span><span><b>Alertes météo</b><small>L'abonnement aux alertes de Thiès, puis le désabonnement avec « stop météo ».</small></span></button></li>
-            <li><button type="button" data-t="66"><span class="temps"><svg aria-hidden="true"><use href="#i-lecture"/></svg>1:06</span><span><b>Fiche technique de la tomate</b><small>La fiche envoyée en PDF dans WhatsApp, avec sa source (CDH-ISRA).</small></span></button></li>
-          </ol>
-          <p class="video-note">Touchez un chapitre pour aller directement au passage.</p>
-        </div>
-      </div>
-
-      <div class="captures-tete">
         <div>
-          <h3>Les captures d'écran</h3>
-          <p>Faites défiler pour voir chaque service.</p>
-        </div>
-        <div class="fleches">
-          <button type="button" id="prec" aria-label="Capture précédente" aria-controls="carrousel"><svg class="ico" aria-hidden="true"><use href="#i-gauche"/></svg></button>
-          <span class="compteur" id="compteur" aria-live="polite">1 / 5</span>
-          <button type="button" id="suiv" aria-label="Capture suivante" aria-controls="carrousel"><svg class="ico" aria-hidden="true"><use href="#i-droite"/></svg></button>
+          <h3>Une conversation, du début à la fin</h3>
+          <p class="duree" id="video-desc">1 min 40, avec le son. Questions vocales en wolof, réponses vocales de Mariama.</p>
+          <ol class="chapitres" aria-label="Chapitres de la vidéo">
+            <li><button type="button" data-t="3"><span class="t">0:03</span><span><b>Démarche en wolof</b><small>L'extrait de naissance, la réponse vocale et le lien Sénégal Services.</small></span></button></li>
+            <li><button type="button" data-t="25"><span class="t">0:25</span><span><b>Trouver la mairie</b><small>Le lien de la carte vers l'Hôtel de Ville de Dakar.</small></span></button></li>
+            <li><button type="button" data-t="46"><span class="t">0:46</span><span><b>Météo de Dakar</b><small>Les prévisions en texte, puis le graphique sur 7 jours.</small></span></button></li>
+            <li><button type="button" data-t="53"><span class="t">0:53</span><span><b>Alertes météo</b><small>L'abonnement pour Thiès, puis l'arrêt avec « stop météo ».</small></span></button></li>
+            <li><button type="button" data-t="66"><span class="t">1:06</span><span><b>Fiche de la tomate</b><small>La fiche en PDF, avec sa source (CDH-ISRA).</small></span></button></li>
+          </ol>
         </div>
       </div>
-      <ul class="carrousel" id="carrousel" tabindex="0" aria-label="Captures de conversations avec Mariama">
-        <li>
-          <div class="telephone"><picture><source srcset="captures/demarche_wolof.webp" type="image/webp"><img src="captures/demarche_wolof.jpg" alt="Question vocale en wolof sur l'état civil ; Mariama répond par un message vocal et donne le lien Sénégal Services." width="384" height="832" loading="lazy" decoding="async"></picture></div>
-          <div class="legende"><b>Démarche en wolof <em>Wolof</em></b><p>Une question sur l'état civil, la réponse et sa source.</p></div>
-        </li>
-        <li>
-          <div class="telephone"><picture><source srcset="captures/vocal.webp" type="image/webp"><img src="captures/vocal.jpg" alt="La réponse vocale de Mariama en cours de lecture dans WhatsApp, suivie du lien de la source." width="384" height="832" loading="lazy" decoding="async"></picture></div>
-          <div class="legende"><b>Interaction vocale <em>Vocal</em></b><p>Mariama répond avec sa voix : il suffit d'écouter.</p></div>
-        </li>
-        <li>
-          <div class="telephone"><picture><source srcset="captures/localisation.webp" type="image/webp"><img src="captures/localisation.jpg" alt="Deux questions vocales ; Mariama répond en vocal et envoie un lien de carte vers l'Hôtel de Ville de Dakar." width="384" height="832" loading="lazy" decoding="async"></picture></div>
-          <div class="legende"><b>Recherche d'adresse</b><p>Le lien de la carte vers l'Hôtel de Ville de Dakar.</p></div>
-        </li>
-        <li>
-          <div class="telephone"><picture><source srcset="captures/meteo.webp" type="image/webp"><img src="captures/meteo.jpg" alt="Prévisions météo pour Thiès en texte, puis un graphique sur 7 jours : températures, pluie, risque de pluie et vent." width="384" height="832" loading="lazy" decoding="async"></picture></div>
-          <div class="legende"><b>Prévision météo</b><p>Les prévisions de Thiès en texte et en graphique sur 7 jours.</p></div>
-        </li>
-        <li>
-          <div class="telephone"><picture><source srcset="captures/alerte.webp" type="image/webp"><img src="captures/alerte.jpg" alt="Abonnement aux alertes météo de Thiès, puis un exemple d'alerte rouge marqué « démonstration »." width="384" height="832" loading="lazy" decoding="async"></picture></div>
-          <div class="legende"><b>Alerte météo</b><p>Abonnement en un message. L'alerte affichée ici est une démonstration.</p></div>
-        </li>
-      </ul>
-      <p class="note-demo">La capture « Interaction vocale » est tirée de l'enregistrement d'écran d'une vraie conversation.</p>
+
+      <div class="captures">
+        <div class="captures-tete">
+          <h3>Captures d'écran</h3>
+          <div class="fleches">
+            <button type="button" id="prec" aria-label="Capture précédente" aria-controls="carrousel"><svg aria-hidden="true"><use href="#i-gauche"/></svg></button>
+            <span class="compteur" id="compteur" aria-live="polite">1 / 5</span>
+            <button type="button" id="suiv" aria-label="Capture suivante" aria-controls="carrousel"><svg aria-hidden="true"><use href="#i-droite"/></svg></button>
+          </div>
+        </div>
+        <ul class="carrousel" id="carrousel" tabindex="0" aria-label="Captures de conversations avec Mariama">
+          <li>
+            <div class="telephone"><picture><source srcset="captures/demarche_wolof.webp" type="image/webp"><img src="captures/demarche_wolof.jpg" alt="Question vocale en wolof sur l'état civil ; Mariama répond par un message vocal et donne le lien Sénégal Services." width="384" height="832" loading="lazy" decoding="async"></picture></div>
+            <div><b>Démarche en wolof</b><p>La question, la réponse et sa source.</p></div>
+          </li>
+          <li>
+            <div class="telephone"><picture><source srcset="captures/vocal.webp" type="image/webp"><img src="captures/vocal.jpg" alt="La réponse vocale de Mariama en cours de lecture dans WhatsApp, suivie du lien de la source." width="384" height="832" loading="lazy" decoding="async"></picture></div>
+            <div><b>Réponse vocale</b><p>Image tirée de l'enregistrement d'écran d'une vraie conversation.</p></div>
+          </li>
+          <li>
+            <div class="telephone"><picture><source srcset="captures/localisation.webp" type="image/webp"><img src="captures/localisation.jpg" alt="Deux questions vocales ; Mariama répond en vocal et envoie un lien de carte vers l'Hôtel de Ville de Dakar." width="384" height="832" loading="lazy" decoding="async"></picture></div>
+            <div><b>Recherche d'adresse</b><p>Le lien de la carte vers l'Hôtel de Ville de Dakar.</p></div>
+          </li>
+          <li>
+            <div class="telephone"><picture><source srcset="captures/meteo.webp" type="image/webp"><img src="captures/meteo.jpg" alt="Prévisions météo pour Thiès en texte, puis un graphique sur 7 jours : températures, pluie, risque de pluie et vent." width="384" height="832" loading="lazy" decoding="async"></picture></div>
+            <div><b>Prévision météo</b><p>Thiès, en texte et en graphique sur 7 jours.</p></div>
+          </li>
+          <li>
+            <div class="telephone"><picture><source srcset="captures/alerte.webp" type="image/webp"><img src="captures/alerte.jpg" alt="Abonnement aux alertes météo de Thiès, puis un exemple d'alerte rouge marqué « démonstration »." width="384" height="832" loading="lazy" decoding="async"></picture></div>
+            <div><b>Alerte météo</b><p>L'abonnement est réel. L'alerte affichée est une démonstration, pas une vraie alerte.</p></div>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- ========== Pourquoi Mariama ========== -->
-  <section class="pourquoi" id="pourquoi" aria-labelledby="titre-pourquoi">
+  <!-- 5. Fiabilité -->
+  <section class="blanc" id="fiabilite" aria-labelledby="titre-fiabilite">
     <div class="colonne">
-      <div class="tete large">
-        <span class="surtitre">Pourquoi Mariama ?</span>
-        <h2 id="titre-pourquoi">Parce que l'inclusion commence quand personne n'est laissé de côté.</h2>
-        <p>Une technologie pensée pour rendre l'information accessible à toutes et à tous, quelles que soient leurs capacités, leur niveau de lecture ou leur langue.</p>
-        <p>Parce que tout le monde doit pouvoir accéder à l'information, comprendre et s'exprimer, en français comme en wolof, par la voix ou par d'autres moyens de communication.</p>
-        <p class="engagement">Avec Mariama, la langue, la lecture ou les capacités de chacun ne doivent plus être des barrières à l'accès au numérique.</p>
-      </div>
-      <ul class="valeurs">
-        <li><svg class="ico" aria-hidden="true"><use href="#i-acces"/></svg><h3>Accessible</h3><p>Elle vit dans WhatsApp, l'application déjà utilisée chaque jour. Rien à installer.</p></li>
-        <li><svg class="ico" aria-hidden="true"><use href="#i-langues"/></svg><h3>Multilingue</h3><p>Elle comprend et répond en français et en wolof, même quand les deux se mélangent.</p></li>
-        <li><svg class="ico" aria-hidden="true"><use href="#i-vocal"/></svg><h3>Vocale</h3><p>On lui parle par message vocal, elle répond avec un message audio.</p></li>
-        <li><svg class="ico" aria-hidden="true"><use href="#i-source"/></svg><h3>Documentée</h3><p>Ses réponses s'appuient sur des sources identifiables, citées dans la conversation.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ========== Fiabilité ========== -->
-  <section id="fiabilite" aria-labelledby="titre-fiabilite">
-    <div class="colonne">
-      <div class="tete">
-        <span class="surtitre">Fiabilité et confiance</span>
+      <div class="intro">
         <h2 id="titre-fiabilite">D'où viennent les réponses</h2>
-        <p>Mariama répond à partir de fiches préparées par l'équipe. Quand elle ne trouve pas l'information, elle le dit au lieu d'inventer.</p>
+        <p>Mariama répond à partir de fiches préparées par l'équipe. Quand elle ne trouve pas, elle le dit au lieu d'inventer.</p>
       </div>
-      <div class="sources">
-        <div class="source">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></span>
-          <h3>Démarches administratives</h3>
-          <p>Fiches établies à partir de sources publiques identifiées, en particulier <b>Sénégal Services</b>. Le lien de la source accompagne la réponse.</p>
-        </div>
-        <div class="source">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-meteo"/></svg></span>
-          <h3>Météo</h3>
-          <p>Prévisions du service <b>Open-Meteo</b>. Ce sont des prévisions, pas des bulletins officiels de l'ANACIM, et elles peuvent changer.</p>
-        </div>
-        <div class="source">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-pdf"/></svg></span>
-          <h3>Fiches techniques agricoles</h3>
-          <p>Extraits de sources publiées, notamment les fiches du <b>CDH-ISRA</b> (Centre pour le développement de l'horticulture) et d'<b>Agrisenegal</b>. Chaque fiche indique si elle a été relue par l'ingénieur agronome.</p>
-        </div>
-        <div class="source">
-          <span class="rond"><svg class="ico" aria-hidden="true"><use href="#i-verif"/></svg></span>
-          <h3>Validation par des spécialistes</h3>
-          <p>Les conseils agricoles sont validés par l'ingénieur agronome <b>Gora Thiam</b>. Les textes en wolof sont relus par un locuteur expert, et cette relecture se poursuit.</p>
-        </div>
-      </div>
-      <div class="bas-fiabilite">
-        <div class="limites">
-          <h3>Les limites de Mariama</h3>
+      <div class="fiabilite">
+        <div class="bloc">
+          <h3>Sources</h3>
           <ul>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-attention"/></svg><span><b>Pas de diagnostic médical.</b> Pour la santé, elle oriente vers le poste de santé.</span></li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-attention"/></svg><span><b>Aucun produit phytosanitaire recommandé.</b> Elle oriente vers l'ANCAR ou la Direction de la protection des végétaux.</span></li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-attention"/></svg><span><b>Elle ne remplace pas un service officiel.</b> Pour une décision importante, vérifiez auprès du service concerné.</span></li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-attention"/></svg><span><b>Elle peut ne pas avoir la réponse.</b> Dans ce cas, elle le dit, et la question aide l'équipe à compléter les fiches.</span></li>
+            <li><b>Démarches :</b> sources publiques, en particulier Sénégal Services. Le lien accompagne la réponse.</li>
+            <li><b>Météo :</b> prévisions Open-Meteo. Ce ne sont pas des bulletins officiels de l'ANACIM, et elles peuvent changer.</li>
+            <li><b>Agriculture :</b> fiches du CDH-ISRA (Centre pour le développement de l'horticulture) et d'Agrisenegal.</li>
           </ul>
         </div>
-        <div class="donnees">
+        <div class="bloc">
+          <h3>Relecture humaine</h3>
+          <ul>
+            <li><b>Conseils agricoles</b> validés par l'ingénieur agronome Gora Thiam. Chaque fiche indique si elle a été relue.</li>
+            <li><b>Textes en wolof</b> relus par un locuteur expert. Cette relecture se poursuit.</li>
+          </ul>
+        </div>
+        <div class="bloc">
+          <h3>Limites</h3>
+          <ul>
+            <li><b>Pas de diagnostic médical.</b> Elle oriente vers le poste de santé.</li>
+            <li><b>Aucun produit phytosanitaire recommandé.</b> Elle oriente vers l'ANCAR ou la DPV.</li>
+            <li><b>Elle ne remplace pas un service officiel.</b> Pour une décision importante, vérifiez auprès du service concerné.</li>
+            <li><b>Elle peut ne pas avoir la réponse</b>, ou mal comprendre une question. La question aide alors l'équipe à compléter les fiches.</li>
+          </ul>
+        </div>
+        <div class="bloc">
           <h3>Vos données</h3>
-          <p>Mariama garde la question et la réponse, sans le numéro de téléphone, pour améliorer le service. Les messages vocaux ne sont pas conservés.</p>
-          <p>Pour les alertes météo, seuls le numéro, la ou les villes choisies et la langue sont gardés. On peut se désabonner à tout moment en écrivant « stop météo ».</p>
-          <p class="contact">Une question sur vos données : <span style="user-select:all">llamasocialnetwork@gmail.com</span></p>
+          <ul>
+            <li>La question et la réponse sont gardées <b>sans le numéro de téléphone</b>, pour améliorer le service.</li>
+            <li>Les messages vocaux <b>ne sont pas conservés</b>.</li>
+            <li>Pour les alertes, seuls le numéro, les villes choisies et la langue sont gardés. Écrivez « stop météo » pour arrêter.</li>
+          </ul>
+          <p class="contact">Une question sur vos données : <span>llamasocialnetwork@gmail.com</span></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== Équipe ========== -->
-  <section class="blanc" id="equipe" aria-labelledby="titre-equipe">
-    <div class="colonne">
-      <div class="tete">
-        <span class="surtitre">Équipe</span>
-        <h2 id="titre-equipe">L'équipe du projet</h2>
-        <p>Mariama est née du projet Xamle, « savoir, connaître » en wolof.</p>
+  <!-- 6. Le projet et l'équipe -->
+  <section id="projet" aria-labelledby="titre-projet">
+    <div class="colonne projet">
+      <div class="texte">
+        <h2 id="titre-projet">Le projet</h2>
+        <p>Xamle veut dire « savoir, connaître » en wolof. Le projet part d'une idée simple : l'information utile doit être accessible à la voix et en wolof, pas seulement à l'écrit en français.</p>
+        <p>Mariama est son assistante sur WhatsApp, l'application que l'on utilise déjà.</p>
+        <p class="prix">Finaliste du P.A.S Challenge 2026, 1<sup>er</sup> du thème « Langues africaines ».</p>
       </div>
-      <div class="equipe">
+      <div class="equipe" aria-label="L'équipe">
         <article class="membre">
-          <div class="photo"><picture><source srcset="equipe/mariama.webp" type="image/webp"><img src="equipe/mariama.jpg" alt="Portrait de Mariama Barry" width="400" height="400" loading="lazy" decoding="async"></picture></div>
+          <picture><source srcset="equipe/mariama.webp" type="image/webp"><img src="equipe/mariama.jpg" alt="Portrait de Mariama Barry" width="400" height="400" loading="lazy" decoding="async"></picture>
           <div>
             <h3>Mariama Barry</h3>
             <p class="role">Porteuse du projet</p>
@@ -750,34 +517,34 @@
           </div>
         </article>
         <article class="membre">
-          <div class="photo"><picture><source srcset="equipe/gora.webp" type="image/webp"><img src="equipe/gora.jpg" alt="Portrait de Gora Thiam" width="400" height="400" loading="lazy" decoding="async"></picture></div>
+          <picture><source srcset="equipe/gora.webp" type="image/webp"><img src="equipe/gora.jpg" alt="Portrait de Gora Thiam" width="400" height="400" loading="lazy" decoding="async"></picture>
           <div>
             <h3>Gora Thiam</h3>
             <p class="role">Contenus agricoles</p>
-            <p class="detail">Ingénieur agronome (ENSA). Expertise et validation des contenus agricoles.</p>
+            <p class="detail">Ingénieur agronome (ENSA). Il valide les contenus agricoles.</p>
           </div>
         </article>
       </div>
-      <p class="concours"><span class="trophee"><span>1<sup>er</sup></span></span><span>Projet finaliste du P.A.S Challenge 2026, 1<sup>er</sup> du thème « Langues africaines ».</span></p>
     </div>
   </section>
 
-  <!-- ========== Appel final ========== -->
-  <section aria-labelledby="titre-final">
+  <!-- 7. Contact -->
+  <section class="contact-final" id="contact" aria-labelledby="titre-contact">
     <div class="colonne">
-      <div class="final">
-        <span class="barres" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-        <h2 id="titre-final">Une question ? Demandez à Mariama.</h2>
-        <p>Elle vous répond sur WhatsApp, en français ou en wolof, par écrit ou en vocal.</p>
+      <div>
+        <h2 id="titre-contact">Posez votre première question.</h2>
+        <p>Mariama répond sur WhatsApp, en wolof ou en français, par écrit ou en vocal.</p>
         <div class="actions">
           <a class="btn-wa grand" href="https://wa.me/221781477849?text=Bonjour%20Mariama" target="_blank" rel="noopener">
-            <svg aria-hidden="true"><use href="#i-wa"/></svg>Discuter avec Mariama sur WhatsApp
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Discuter avec Mariama
           </a>
-          <div class="numero">
-            <span class="num" id="numero2">+221 78 147 78 49</span>
-            <button class="copier" type="button" data-cible="numero2">Copier</button>
-          </div>
+          <span class="numero"><span class="num" id="numero">+221 78 147 78 49</span><button class="copier" type="button" data-cible="numero">Copier</button></span>
         </div>
+        <p class="mail">Contact par e-mail : <span>llamasocialnetwork@gmail.com</span></p>
+      </div>
+      <div class="qr">
+        <div class="carre"><img src="qr_whatsapp.svg" alt="QR code qui ouvre la conversation WhatsApp avec Mariama" width="148" height="148"></div>
+        Scannez avec votre téléphone
       </div>
     </div>
   </section>
@@ -785,30 +552,13 @@
 
 <footer>
   <div class="colonne">
-    <div>
-      <div class="marque-pied">
-        <svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#FFFFFF"/><path d="M256 92c-98 0-178 66-178 148 0 46 25 87 65 114l-17 70c-2 8 7 14 14 9l78-50c12 3 25 4 38 4 98 0 178-66 178-147S354 92 256 92z" fill="#044724"/><g fill="#FCB002"><rect x="163" y="206" width="26" height="70" rx="13"/><rect x="207" y="170" width="26" height="142" rx="13"/><rect x="251" y="140" width="26" height="202" rx="13"/><rect x="295" y="178" width="26" height="126" rx="13"/><rect x="339" y="212" width="26" height="58" rx="13"/></g></svg>
-        <span><b>Mariama</b><br><small>un projet Xamle</small></span>
-      </div>
-      <p>L'assistante WhatsApp en français et en wolof : démarches, météo et conseils agricoles au Sénégal.</p>
-    </div>
-    <div>
-      <h4>Le site</h4>
-      <nav aria-label="Liens de bas de page">
-        <a href="#fonctionnalites">Fonctionnalités</a>
-        <a href="#demonstration">Démonstration</a>
-        <a href="#fiabilite">Fiabilité</a>
-        <a href="#equipe">Équipe</a>
-      </nav>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <nav aria-label="Contact">
-        <a href="https://wa.me/221781477849?text=Bonjour%20Mariama" target="_blank" rel="noopener">WhatsApp : +221 78 147 78 49</a>
-        <span style="user-select:all">llamasocialnetwork@gmail.com</span>
-      </nav>
-    </div>
-    <div class="bas"><span>© 2026 Projet Xamle · Mariama Barry, Gora Thiam</span><span>Finaliste du P.A.S Challenge 2026</span></div>
+    <span>© 2026 Projet Xamle · Mariama Barry, Gora Thiam</span>
+    <nav aria-label="Liens de bas de page">
+      <a href="#services">Services</a>
+      <a href="#demonstration">Démonstration</a>
+      <a href="#fiabilite">Fiabilité</a>
+      <a href="#projet">Le projet</a>
+    </nav>
   </div>
 </footer>
 
@@ -834,6 +584,7 @@
 
   // Menu mobile
   var menu = document.getElementById("menu"), bascule = document.getElementById("bascule");
+  var mobile = window.matchMedia("(max-width: 900px)");
   function fermer() { menu.hidden = true; bascule.setAttribute("aria-expanded", "false"); bascule.setAttribute("aria-label", "Ouvrir le menu"); bascule.querySelector("use").setAttribute("href", "#i-menu"); }
   bascule.addEventListener("click", function () {
     var ouvrir = menu.hidden;
@@ -842,17 +593,17 @@
     bascule.setAttribute("aria-label", ouvrir ? "Fermer le menu" : "Ouvrir le menu");
     bascule.querySelector("use").setAttribute("href", ouvrir ? "#i-fermer" : "#i-menu");
   });
-  menu.addEventListener("click", function (e) { if (e.target.closest("a") && window.matchMedia("(max-width: 920px)").matches) fermer(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menu.hidden && window.matchMedia("(max-width: 920px)").matches) { fermer(); bascule.focus(); } });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a") && mobile.matches) fermer(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menu.hidden && mobile.matches) { fermer(); bascule.focus(); } });
 
-  // En-tête : filet au défilement ; bouton flottant après l'ouverture
+  // En-tête : filet au défilement ; bouton flottant entre l'accueil et le contact
   var entete = document.getElementById("entete"), flottant = document.getElementById("flottant");
-  var accueil = document.getElementById("accueil"), final = document.getElementById("titre-final");
+  var accueil = document.getElementById("titre-accueil"), contact = document.getElementById("contact");
   function surDefilement() {
     entete.classList.toggle("defile", window.scrollY > 8);
-    var finAccueil = accueil.getBoundingClientRect().bottom < 0;
-    var finalVisible = final.getBoundingClientRect().top < window.innerHeight;
-    flottant.classList.toggle("cache", !finAccueil || finalVisible);
+    var apresAccueil = accueil.getBoundingClientRect().bottom < 0;
+    var contactVisible = contact.getBoundingClientRect().top < window.innerHeight;
+    flottant.classList.toggle("cache", !apresAccueil || contactVisible);
   }
   window.addEventListener("scroll", surDefilement, { passive: true });
   surDefilement();
@@ -862,9 +613,8 @@
   var items = car.querySelectorAll("li");
   function pas() { return items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : car.clientWidth; }
   function maj() {
-    var i = Math.round(car.scrollLeft / pas());
     var max = car.scrollWidth - car.clientWidth - 2;
-    if (car.scrollLeft >= max) i = items.length - 1;
+    var i = car.scrollLeft >= max ? items.length - 1 : Math.round(car.scrollLeft / pas());
     compteur.textContent = (Math.min(i, items.length - 1) + 1) + " / " + items.length;
     prec.disabled = car.scrollLeft <= 2;
     suiv.disabled = car.scrollLeft >= max;
@@ -879,9 +629,10 @@
   window.addEventListener("resize", maj);
   maj();
 
-  // Vidéo : chapitres cliquables et chapitre en cours mis en évidence
+  // Vidéo : chapitres cliquables, chapitre en cours mis en évidence
   var video = document.getElementById("video-demo");
   var chapitres = Array.prototype.slice.call(document.querySelectorAll(".chapitres button"));
+  function lire() { var l = video.play(); if (l && l.catch) l.catch(function () {}); }
   function aller(t) {
     if (video.readyState >= 1) { video.currentTime = t; }
     else {
@@ -889,26 +640,22 @@
       video.addEventListener("loadedmetadata", function () { video.currentTime = t; }, { once: true });
       video.load();
     }
-    var lecture = video.play();
-    if (lecture && lecture.catch) lecture.catch(function () {});
+    lire();
   }
-  chapitres.forEach(function (b) {
-    b.addEventListener("click", function () { aller(Number(b.dataset.t)); });
-  });
+  chapitres.forEach(function (b) { b.addEventListener("click", function () { aller(Number(b.dataset.t)); }); });
   video.addEventListener("timeupdate", function () {
     var actif = null;
     chapitres.forEach(function (b) { if (video.currentTime + 0.5 >= Number(b.dataset.t)) actif = b; });
     chapitres.forEach(function (b) { if (b === actif) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
   });
 
-  // Lien « Voir la démo en vidéo » : descend jusqu'à la vidéo et la lance
+  // « Voir la démo » : descend jusqu'à la vidéo et la lance
   document.getElementById("voir-video").addEventListener("click", function (e) {
     e.preventDefault();
     var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     document.getElementById("video").scrollIntoView({ behavior: reduit ? "auto" : "smooth", block: "center" });
     history.replaceState(null, "", "#video");
-    var lecture = video.play();
-    if (lecture && lecture.catch) lecture.catch(function () {});
+    lire();
   });
 })();
 </script>
